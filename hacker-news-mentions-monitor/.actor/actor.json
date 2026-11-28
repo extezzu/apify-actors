@@ -1,0 +1,37 @@
+{
+  "actorSpecification": 1,
+  "name": "hacker-news-mentions-monitor",
+  "title": "Hacker News Mentions Monitor (Keywords, New-Only Mode)",
+  "description": "Track mentions of your brand, product, competitor or topic on Hacker News: stories and comments with links, points and author. Schedule it to get only new mentions.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "meta": { "templateId": "project_empty" },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "views": {
+        "overview": {
+          "title": "Mentions",
+          "transformation": { "fields": ["keyword", "type", "title", "text", "points", "numComments", "author", "date", "hnUrl", "url"] },
+          "display": {
+            "component": "table",
+            "properties": {
+              "keyword": { "label": "Keyword" },
+              "type": { "label": "Type" },
+              "title": { "label": "Title" },
+              "text": { "label": "Text" },
+              "points": { "label": "Points" },
+              "numComments": { "label": "Comments" },
+              "author": { "label": "Author" },
+              "date": { "label": "Date", "format": "date" },
+              "hnUrl": { "label": "HN link", "format": "link" },
+              "url": { "label": "Linked URL", "format": "link" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

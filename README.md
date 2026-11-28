@@ -8,6 +8,7 @@ Small, focused, pay-per-result tools that run in the cloud on [Apify](https://ap
 | **Sitemap URL Validator** | Crawls `sitemap.xml` (incl. sitemap indexes) and checks every URL: status codes, redirects, noindex, canonical mismatches, slow pages. | $2 / 1,000 URLs | [apify.com/extezzu/sitemap-url-validator](https://apify.com/extezzu/sitemap-url-validator) |
 | **Security Headers & SSL Audit** | Bulk-checks domains for certificate expiry, HTTP→HTTPS redirect, HSTS, CSP, clickjacking protection, insecure cookies; grades each site A–F. | $4 / 1,000 sites | [apify.com/extezzu/security-headers-ssl-audit](https://apify.com/extezzu/security-headers-ssl-audit) |
 | **App Store Reviews (multi-country)** | Apple App Store reviews for any app across up to ~100 storefronts; star/keyword/date filters; new-only mode for scheduled monitoring. | $0.40 / 1,000 reviews | [apify.com/extezzu/app-store-reviews-multi-country](https://apify.com/extezzu/app-store-reviews-multi-country) |
+| **Hacker News Mentions Monitor** | Stories and comments mentioning your brand, competitor or topic; points, links, authors; new-only mode for scheduled monitoring. | $0.50 / 1,000 mentions | not published yet (needs owner approval) |
 
 ## Why use the hosted version?
 - Scheduled runs (daily/weekly) with email or Slack alerts when something breaks.

@@ -1,0 +1,56 @@
+{
+  "title": "Hacker News Mentions Monitor",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keywords": {
+      "title": "Keywords",
+      "type": "array",
+      "description": "Brand, product, competitor or topic words to search for, e.g. \"apify\" or \"web scraping\". Each keyword is searched separately (Hacker News full-text search).",
+      "editor": "stringList",
+      "prefill": ["web scraping"]
+    },
+    "includeStories": {
+      "title": "Include stories",
+      "type": "boolean",
+      "description": "Include submissions (links, Ask HN, Show HN).",
+      "default": true
+    },
+    "includeComments": {
+      "title": "Include comments",
+      "type": "boolean",
+      "description": "Include comments. Comments are where most honest opinions and recommendations are.",
+      "default": true
+    },
+    "onlyNew": {
+      "title": "Only new since last run",
+      "type": "boolean",
+      "description": "Remember the time of the last run and return only mentions after it. Use with a daily or weekly schedule so you pay only for new mentions. The first run uses 'Look back days'.",
+      "default": false
+    },
+    "lookbackDays": {
+      "title": "Look back days",
+      "type": "integer",
+      "description": "How far back to search (first run, or every run when 'Only new' is off).",
+      "minimum": 1,
+      "maximum": 3650,
+      "default": 30
+    },
+    "minPoints": {
+      "title": "Minimum points (stories only)",
+      "type": "integer",
+      "description": "Skip stories with fewer points. Comments have no points and are not affected.",
+      "minimum": 0,
+      "default": 0
+    },
+    "maxItemsPerKeyword": {
+      "title": "Max mentions per keyword",
+      "type": "integer",
+      "description": "Cap per keyword and run (Hacker News search returns at most 1000 hits per query).",
+      "minimum": 1,
+      "maximum": 1000,
+      "default": 100
+    }
+  },
+  "required": ["keywords"]
+}
