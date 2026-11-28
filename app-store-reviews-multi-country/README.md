@@ -1,4 +1,4 @@
-# App Store Reviews Scraper (Multi-Country, New-Only Mode)
+# Apple App Store Reviews Scraper (100 Countries, Only New Reviews)
 
 Export **Apple App Store reviews** for any iPhone/iPad app — stars, title, full text, app version, author and date — from **one country or ~100 storefronts at once**. Filter by stars, keywords and date, and schedule it to collect **only new reviews**.
 

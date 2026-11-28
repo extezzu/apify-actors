@@ -1,4 +1,4 @@
-# Sitemap URL Validator: Find Broken, Redirected & Noindex URLs in Your Sitemap
+# Sitemap Checker & Broken Link Finder (404, Redirect, Noindex)
 
 Your XML sitemap should only list pages that return **200**, are **indexable** and are the **canonical version**. This Actor reads a site's sitemap (including sitemap indexes and `.gz` files), checks each URL and tells you exactly which ones to fix. It is polite by design: low concurrency, a clear user agent and **robots.txt is respected**.
 

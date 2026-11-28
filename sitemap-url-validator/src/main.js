@@ -203,7 +203,7 @@ function evaluate(check, url) {
 }
 
 async function discoverSitemaps(input) {
-    const u = new URL(input);
+    const u = new URL(/^https?:\/\//i.test(input) ? input : `https://${input}`);
     const origin = u.origin;
     let robots = { rules: [], sitemaps: [], crawlDelay: 0 };
     try {
@@ -293,7 +293,7 @@ try {
         if (remaining <= 0 || limitReached) break;
         let site;
         try {
-            site = await discoverSitemaps(assertPublicHttpUrl(String(raw).trim()).toString());
+            site = await discoverSitemaps(assertPublicHttpUrl(/^https?:\/\//i.test(String(raw).trim()) ? String(raw).trim() : `https://${String(raw).trim()}`).toString());
         } catch (e) {
             log.warning(`Skipping site "${raw}": ${e.message}`);
             summary.sites.push({ site: String(raw), error: e.message });

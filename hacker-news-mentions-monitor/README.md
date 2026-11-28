@@ -1,4 +1,4 @@
-# Hacker News Mentions Monitor (Keywords, New-Only Mode)
+# Hacker News Scraper & Brand Mention Monitor (New-Only)
 
 Find every **Hacker News story and comment** that mentions your brand, product, competitor or topic: text, points, comment count, author, date, a link to the discussion and the linked URL. Run it on a daily or weekly schedule in **new-only mode** and pay only for mentions you have not seen yet.
 
