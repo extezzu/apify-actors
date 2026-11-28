@@ -6,7 +6,7 @@
     "sites": {
       "title": "Sites or sitemap URLs",
       "type": "array",
-      "description": "Website home pages (https://example.com) or direct sitemap URLs (https://example.com/sitemap.xml), up to 50. For a home page the Actor reads robots.txt for Sitemap: entries and falls back to /sitemap.xml. Only URLs on the same host as the site are checked. Only check websites you own or are allowed to test.",
+      "description": "Website home pages (example.com or https://example.com) or direct sitemap URLs (https://example.com/sitemap.xml), up to 50. For a home page the Actor reads robots.txt for Sitemap: entries and falls back to /sitemap.xml. Only URLs on the same host as the site are checked. Only check websites you own or are allowed to test.",
       "editor": "stringList",
       "prefill": [
         "https://crawlee.dev"

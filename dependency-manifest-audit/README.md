@@ -1,4 +1,4 @@
-# Dependency Manifest Audit: package.json & requirements.txt Health Check
+# Dependency Vulnerability Scanner for package.json & requirements.txt
 
 Paste a `package.json` or `requirements.txt` and get a **per-dependency health report in seconds**: outdated versions, deprecated packages, stale projects, license info, known vulnerabilities and a 0-100 risk score. No login, no API key, no GitHub token needed.
 

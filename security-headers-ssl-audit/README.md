@@ -1,4 +1,4 @@
-# Security Headers & SSL Certificate Audit: Bulk-Check Domains, Graded A–F
+# SSL Certificate & Security Headers Checker (Bulk, A-F Grade)
 
 Check hundreds of domains in one run for **SSL/TLS certificate expiry**, **invalid certificates**, a missing **HTTP → HTTPS redirect** and missing **security headers** (HSTS, Content-Security-Policy, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, clickjacking protection). Every site gets a **0–100 score** and an **A–F grade**, so you can sort a whole portfolio by risk in seconds.
 

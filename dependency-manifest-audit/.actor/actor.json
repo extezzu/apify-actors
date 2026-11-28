@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "dependency-manifest-audit",
-  "title": "Dependency Manifest Audit: package.json & requirements.txt Health Check",
-  "description": "Paste a package.json or requirements.txt and get a per-dependency report: outdated, deprecated, stale, license, known vulnerabilities and a risk score.",
+  "title": "Dependency Vulnerability Scanner for package.json & requirements.txt",
+  "description": "Dependency vulnerability scanner and health check: paste a package.json or requirements.txt and get outdated, deprecated, stale, license and OSV vulnerability data with a risk score per package.",
   "version": "1.0",
   "buildTag": "latest",
   "meta": {

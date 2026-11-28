@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "sitemap-url-validator",
-  "title": "Sitemap URL Validator: Find Broken, Redirected & Noindex URLs in Sitemaps",
-  "description": "Reads a site's sitemap(s) and checks every URL: HTTP status, redirects, noindex, canonical mismatches, robots.txt blocks and slow pages. Polite, robots.txt-aware.",
+  "title": "Sitemap Checker & Broken Link Finder (404, Redirect, Noindex)",
+  "description": "Sitemap checker and broken link finder: reads sitemap.xml and checks every URL for 404s, redirect chains, noindex, canonical mismatches and slow pages. Respects robots.txt.",
   "version": "1.0",
   "buildTag": "latest",
   "meta": {
